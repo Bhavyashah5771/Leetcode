@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Bhavyashah5771/Leetcode/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/Bhavyashah5771/Leetcode/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/Bhavyashah5771/Leetcode/tree/master/0168-excel-sheet-column-title) |
+| [0189-rotate-array](https://github.com/Bhavyashah5771/Leetcode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/Bhavyashah5771/Leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Bhavyashah5771/Leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Bhavyashah5771/Leetcode/tree/master/0342-power-of-four) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Bhavyashah5771/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Bhavyashah5771/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/Bhavyashah5771/Leetcode/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/Bhavyashah5771/Leetcode/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Bhavyashah5771/Leetcode/tree/master/0217-contains-duplicate) |
 | [0414-third-maximum-number](https://github.com/Bhavyashah5771/Leetcode/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Bhavyashah5771/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -82,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Bhavyashah5771/Leetcode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Bhavyashah5771/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0125-valid-palindrome](https://github.com/Bhavyashah5771/Leetcode/tree/master/0125-valid-palindrome) |
+| [0189-rotate-array](https://github.com/Bhavyashah5771/Leetcode/tree/master/0189-rotate-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/Bhavyashah5771/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Bhavyashah5771/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Bhavyashah5771/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
